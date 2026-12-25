@@ -1,16 +1,8 @@
 {
-    "last_update": "2026-12-25 03:27",
+    "last_update": "2026-12-25 09:57",
     "spot": 65.9,
-    "btc_spot": 48438.05,
+    "btc_spot": 49492.8,
     "data": [
-        {
-            "date": "2026-12-24",
-            "mstr_pain": 57.0,
-            "btc_pain": 60000.0,
-            "call_oi": 177532,
-            "put_oi": 106447,
-            "is_monthly": false
-        },
         {
             "date": "2026-12-31",
             "mstr_pain": 65.0,
@@ -22,7 +14,7 @@
         {
             "date": "2027-01-08",
             "mstr_pain": 65.0,
-            "btc_pain": 46000.0,
+            "btc_pain": 47000.0,
             "call_oi": 17361,
             "put_oi": 37723,
             "is_monthly": false
@@ -30,7 +22,7 @@
         {
             "date": "2027-01-15",
             "mstr_pain": 85.0,
-            "btc_pain": 46000.0,
+            "btc_pain": 49000.0,
             "call_oi": 435401,
             "put_oi": 234837,
             "is_monthly": true
@@ -38,7 +30,7 @@
         {
             "date": "2027-01-22",
             "mstr_pain": 75.0,
-            "btc_pain": 46000.0,
+            "btc_pain": 49000.0,
             "call_oi": 26599,
             "put_oi": 19435,
             "is_monthly": false
