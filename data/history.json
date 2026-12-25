@@ -1,7 +1,7 @@
 {
-    "last_update": "2026-12-25 09:57",
+    "last_update": "2026-12-26 03:14",
     "spot": 65.9,
-    "btc_spot": 49492.8,
+    "btc_spot": 49366.82,
     "data": [
         {
             "date": "2026-12-31",
@@ -30,7 +30,7 @@
         {
             "date": "2027-01-22",
             "mstr_pain": 75.0,
-            "btc_pain": 49000.0,
+            "btc_pain": 52000.0,
             "call_oi": 26599,
             "put_oi": 19435,
             "is_monthly": false
